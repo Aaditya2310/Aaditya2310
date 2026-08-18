@@ -1,16 +1,24 @@
-## Hi there 👋
+💫 About Me:
+🔭 I’m currently working on — Hands-on Kubernetes and Terraform projects to deepen my infrastructure automation skills
 
-<!--
-**Aaditya2310/Aaditya2310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤝 I’m looking to collaborate on — CI/CD pipeline projects, container orchestration setups, and open-source DevOps tooling
 
-Here are some ideas to get you started:
+🌱 I’m looking for help with — Production-grade Kubernetes deployments and infrastructure-as-code with Terraform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌿 I’m currently learning — Kubernetes and Terraform
+
+💬 Ask me about — CI/CD pipelines (GitHub Actions), Docker, AWS EC2 deployments, and debugging production pipeline failures
+
+🌐 Socials:
+LinkedIn email
+
+💻 Tech Stack:
+AWS Docker Git GitHub Actions GitHub Python NodeJS MongoDB MySQL
+
+📊 GitHub Stats:
+
+
+
+
+
+
